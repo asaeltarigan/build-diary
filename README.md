@@ -1,10 +1,10 @@
 # Build Diary - Gabriel Asael Tarigan
 
-Automated engineering log. What I build, run, and ship - updated daily.
+A log of public work, rebuilt weekly from live state: commits pushed to my public repositories, the status of the teaching services I run, and the research papers in motion. Nothing is written by hand; when nothing changes, the log stays silent.
 
-- Systems: self-hosted AI competition platform (ARISE), student surveys, quiz portals, budget app, research paper pipeline
-- See `entries/` for the daily log.
-- Latest highlights:
+- Entries in `entries/` (one file per week).
+- Sources: GitHub public commit history, local service checks, `paper-pipeline/` directories.
+- Latest highlight:
 
 ![Budget App](assets/budget-app.png)
 
